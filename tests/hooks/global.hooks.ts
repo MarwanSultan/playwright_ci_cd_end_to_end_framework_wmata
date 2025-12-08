@@ -7,7 +7,7 @@ let browser: Browser;
 
 test.beforeEach(async ({ page }) => {
   console.log('HOOK RUNNING - about to goto');
-  await page.goto('https://www.wmata.com/', { waitUntil: 'domcontentloaded', timeout: 300000 });
+  await page.goto('https://www.wmata.com/', { waitUntil: 'domcontentloaded', timeout: 60000 });
   
 });
 
