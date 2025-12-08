@@ -22,9 +22,9 @@ Automated end-to-end testing framework for the **WMATA website** using [Playwrig
 ```bash
 git clone https://github.com/MarwanSultan/playwright_end_to_end_framework_wmata.git
 cd playwright_end_to_end_framework_wmata
+```
 
 ## Install dependecies
-```
 npm install
 
 npx playwright install
