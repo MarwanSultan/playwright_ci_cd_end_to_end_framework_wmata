@@ -1,7 +1,7 @@
 # Playwright End-to-End Framework for WMATA
 
-Automated end-to-end testing framework for the **WMATA website** using [Playwright](https://playwright.dev/). Designed for maintainable, scalable, and reliable browser tests.
-
+Playwright CI/CD End-to-End Automation Framework (WMATA)
+This framework provides scalable, maintainable, and secure end-to-end test automation for the WMATA website using Playwright. It supports cross-browser execution (Chromium, Firefox, WebKit) and integrates static application security testing (SAST) using SonarQube and GitHub Actions. Fully optimized for UI and API testing in a CI/CD pipeline, enabling continuous delivery of reliable and secure software.
 ---
 
 ## Features
