@@ -22,20 +22,6 @@ export default defineConfig({
   },
 
   projects: [
-    /* 👇 This project ensures pop-ups are BLOCKED */
-    {
-      name: "pop-up blocker",
-      use: {
-        permissions: [], // Deny all permissions
-        launchOptions: {
-          args: [
-            "--disable-notifications",
-            "--disable-geolocation",         // Disable geolocation usage
-            "--deny-permission-prompts"      // Suppress ALL browser prompts
-          ]
-        }
-      },
-    },
 
     /* 👇 Normal Chromium tests, still blocking popups */
     {
